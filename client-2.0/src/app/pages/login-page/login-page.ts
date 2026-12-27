@@ -8,4 +8,6 @@ import { LoginCard } from '../../components/login-card/login-card';
   styleUrl: './login-page.scss',
   templateUrl: './login-page.html',
 })
-export class LoginPage {}
+export class LoginPage {
+  submitLoginCreds() {}
+}
